@@ -18,7 +18,7 @@ public class ModCreativeModeTabs {
 
     public static final Supplier<CreativeModeTab> POPPY_PLAYTIME_BLOCKS = CREATIVE_MODE_TABS.register("blocks",
             () -> CreativeModeTab.builder()
-                    .icon(() -> new ItemStack(ModBlocks.RED_WHITE_FACTORY_TILES.get()))
+                    .icon(() -> new ItemStack(ModIcons.BLOCKS_TAB_ICON.get()))
                     .title(Component.translatable("tabs.ppb.blocks"))
                     .displayItems((itemDisplayParameters, output) -> {
                         output.accept(ModBlocks.WHITE_FACTORY_TILES);
@@ -86,7 +86,7 @@ public class ModCreativeModeTabs {
 
     public static final Supplier<CreativeModeTab> POPPY_PLAYTIME_DECOR = CREATIVE_MODE_TABS.register("decor",
             () -> CreativeModeTab.builder()
-                    .icon(() -> new ItemStack(ModBlocks.BLUE_FENCE_WALL_DECOR.get()))
+                    .icon(() -> new ItemStack(ModIcons.DECOR_TAB_ICON.get()))
                     .title(Component.translatable("tabs.ppb.decor"))
                     .displayItems((itemDisplayParameters, output) -> {
                         output.accept(ModBlocks.BLUE_FENCE_WALL_DECOR);
@@ -105,7 +105,7 @@ public class ModCreativeModeTabs {
 
     public static final Supplier<CreativeModeTab> POPPY_PLAYTIME_UTILITY = CREATIVE_MODE_TABS.register("utility",
             () -> CreativeModeTab.builder()
-                    .icon(() -> new ItemStack(ModBlocks.COLOR_CODER.get()))
+                    .icon(() -> new ItemStack(ModIcons.UTILITY_TAB_ICON.get()))
                     .title(Component.translatable("tabs.ppb.utility"))
                     .displayItems((itemDisplayParameters, output) -> {
                         output.accept(ModItems.OMNITOOL);
@@ -114,7 +114,7 @@ public class ModCreativeModeTabs {
 
     public static final Supplier<CreativeModeTab> POPPY_PLAYTIME_MONSTERS = CREATIVE_MODE_TABS.register("monsters",
             () -> CreativeModeTab.builder()
-                    .icon(() -> new ItemStack(ModBlocks.HUGGY_STATUE.get()))
+                    .icon(() -> new ItemStack(ModIcons.MONSTERS_TAB_ICON.get()))
                     .title(Component.translatable("tabs.ppb.monsters"))
                     .displayItems((itemDisplayParameters, output) -> {
                         output.accept(ModBlocks.HUGGY_STATUE);
@@ -123,7 +123,7 @@ public class ModCreativeModeTabs {
 
     public static final Supplier<CreativeModeTab> POPPY_PLAYTIME_STATUES = CREATIVE_MODE_TABS.register("statues",
             () -> CreativeModeTab.builder()
-                    .icon(() -> new ItemStack(ModBlocks.HUGGY_STATUE.get()))
+                    .icon(() -> new ItemStack(ModIcons.MONSTER_STATUES_TAB_ICON.get()))
                     .title(Component.translatable("tabs.ppb.statues"))
                     .displayItems((itemDisplayParameters, output) -> {
                         output.accept(ModBlocks.HUGGY_STATUE);

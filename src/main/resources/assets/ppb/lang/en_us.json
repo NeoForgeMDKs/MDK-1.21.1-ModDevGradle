@@ -1,10 +1,12 @@
 {
   "item.ppb.omnitool": "Omni-Tool",
 
-  "block.pbb.white_factory_tiles": "White Factory Tiles",
-  "block.pbb.red_white_factory_tiles": "Red & White Factory Tiles",
-  "block.pbb.blue_white_factory_tiles": "Blue & White Factory Tiles",
-  "block.pbb.yellow_white_factory_tiles": "Yellow & White Factory Tiles",
+  "block.ppb.white_factory_tiles": "White Factory Tiles",
+  "block.ppb.red_white_factory_tiles": "Red & White Factory Tiles",
+  "block.ppb.blue_white_factory_tiles": "Blue & White Factory Tiles",
+  "block.ppb.yellow_white_factory_tiles": "Yellow & White Factory Tiles",
+
+  "block.ppb.basic_walls_white": "White Wall",
 
   "block.ppb.small_brick_tiles": "Small Brick Tiles",
   "block.ppb.big_brick_tiles": "Big Brick Tiles",
